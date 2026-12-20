@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google dev style"
+  short_description: "Clear code documentation and technical work descriptions"
+  default_prompt: "Use $google-dev-style to make this documentation or technical work description clear and accurate."
